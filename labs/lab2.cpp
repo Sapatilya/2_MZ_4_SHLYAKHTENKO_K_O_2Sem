@@ -3,13 +3,12 @@
 
 int main() {
     double amount, years, percent;
-    std::cout <<"Enter loan amout, repayment period and interest rate ";
-    std::cin >> amount >> years >> percent;
-
-    double ppm = percent/100/12;
-    double mp = amount*(ppm*pow(1+ppm,years*12))/(pow(1+ppm, years*12)-1);
-    double ta = mp*12*years;
-    double overpayment = ta-amount;
-    std::cout << "Monthly payment = " << mp << " Total amout = " << ta << " Overpayment on loan = " << overpayment << std::endl;
+    std::cout<<"Vvtdite summy, srok oplati i procent ";
+    std::cin>>amount>>years>>percent;
+    double vmesyac=percent/100/12;
+    double plyatej=amount*(vmesyac*pow(1+vmesyac,years*12))/(pow(1+vmesyac, years*12)-1);
+    double vsyaSumma=plyatej*12*years;
+    double pereplata=vsyaSumma-amount;
+    std::cout<<"Plyatej="<<plyatej<<"Vsya Summa = "<< vsyaSumma<<" Pereplata = "<<pereplata<<std::endl;
     return 0;
 }
